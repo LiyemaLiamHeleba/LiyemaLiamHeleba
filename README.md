@@ -2,17 +2,19 @@
 
 **Computer Science Graduate | Software Development | Technology Enthusiast**
 
-I'm based in Cape Town, South Africa, and currently completing my **BSc Honours in Computing at UNISA**. I enjoy turning ideas into working software, especially projects involving computer vision, machine learning, automation and data.
+I'm a Computer Science graduate currently pursuing my BSc Honours in Computing at the University of South Africa (UNISA).
 
-My background also includes business analysis and technical support, which helps me think about both the technology and the people using it.
+I'm passionate about exploring different areas of Computer Science, from software engineering and artificial intelligence to cybersecurity, data systems and computer vision.
+
+I enjoy building things, experimenting with technologies and challenging myself to turn ideas into working applications.
 
 ## 🛠️ Tech I work with
 
-- **Languages:** Python, Java, JavaScript, SQL, HTML, CSS
-- **Data & ML:** PostgreSQL, SQLAlchemy, pandas, scikit-learn, Prefect
-- **Apps & visualisation:** Flask, Streamlit, Plotly
-- **Computer vision:** OpenCV, MediaPipe, NumPy
-- **Tools:** Git, GitHub, Docker, pytest, Jira
+- **Programming Languages:** Python, Java, JavaScript, SQL, HTML, CSS
+- **Software Development:** Flask, REST APIs, Git, GitHub, Docker
+- **Databases & Data:** PostgreSQL, SQLAlchemy, Data Processing, ETL Pipelines
+- **AI & Machine Learning:** Scikit-learn, Isolation Forest, MediaPipe, OpenCV
+- **Tools & Platforms:** VS Code, Linux, Microsoft Azure Fundamentals, Microsoft 365, Jira
 
 ## 🚀 Featured projects
 
