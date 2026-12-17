@@ -18,7 +18,7 @@ I enjoy building things, experimenting with technologies and challenging myself 
 
 ## 🚀 Featured projects
 
-### 🦾 ArcaneX — Augmented Reality Suit *(work in progress)*
+### 🦾 [ArcaneX — Augmented Reality Suit](https://github.com/LiyemaLiamHeleba/ArcaneX/tree/main/ArcaneX) 
 A webcam-based interactive AR project built with **Python, OpenCV and MediaPipe**. It uses pretrained landmark-tracking models and custom gesture logic to drive hand-controlled effects, an armour overlay and a futuristic HUD. I'm continuing to improve its facial tracking and responsiveness.
 
 ### 🔎 [Data Leak Detection & Insider Threat Analytics](https://github.com/LiyemaLiamHeleba/Leak-Detect)
